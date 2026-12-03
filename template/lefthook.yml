@@ -1,3 +1,6 @@
+extends:
+  - ./lefthook.lang.yml
+
 pre-commit:
   commands:
     fmt:

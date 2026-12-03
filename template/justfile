@@ -1,3 +1,5 @@
+import? 'lang.just'
+
 default:
     @just --list
 
