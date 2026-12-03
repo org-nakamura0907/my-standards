@@ -1,0 +1,6 @@
+_subdirectory: template
+_min_copier_version: "9"
+
+project_name:
+  type: str
+  help: プロジェクト名

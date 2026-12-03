@@ -1,0 +1,17 @@
+pre-commit:
+  commands:
+    fmt:
+      run: just fmt
+    lint:
+      run: just lint
+    actionlint:
+      glob: ".github/workflows/*.yml"
+      run: actionlint {staged_files}
+    markdownlint:
+      glob: "**/*.md"
+      run: markdownlint-cli2 {staged_files}
+    yamllint:
+      glob: "**/*.{yml,yaml}"
+      run: yamllint {staged_files}
+    gitleaks:
+      run: gitleaks protect --staged

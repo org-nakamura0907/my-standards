@@ -1,0 +1,26 @@
+default:
+    @just --list
+
+setup:
+    lefthook install
+
+dev:
+    @echo "TODO: dev"
+
+fmt:
+    @echo "TODO: fmt"
+
+lint:
+    actionlint
+    markdownlint-cli2 "**/*.md"
+    yamllint .
+    gitleaks detect
+
+test:
+    @echo "TODO: test"
+
+build:
+    @echo "TODO: build"
+
+clean:
+    @echo "TODO: clean"
