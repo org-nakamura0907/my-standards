@@ -3,10 +3,6 @@ extends:
 
 pre-commit:
   commands:
-    fmt:
-      run: just fmt
-    lint:
-      run: just lint
     actionlint:
       glob: ".github/workflows/*.yml"
       run: actionlint {staged_files}
@@ -17,4 +13,4 @@ pre-commit:
       glob: "**/*.{yml,yaml}"
       run: yamllint {staged_files}
     gitleaks:
-      run: gitleaks protect --staged
+      run: gitleaks git --staged
