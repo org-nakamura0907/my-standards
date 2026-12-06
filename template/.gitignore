@@ -32,6 +32,9 @@ pnpm-debug.log*
 dist/
 .astro/
 
+# Lighthouse CI
+.lighthouseci/
+
 # Next.js
 .next/
 out/

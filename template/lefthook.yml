@@ -1,3 +1,4 @@
+---
 extends:
   - ./lefthook.lang.yml
 
