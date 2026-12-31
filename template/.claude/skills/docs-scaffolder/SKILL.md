@@ -30,8 +30,10 @@ docs/
 │   └── NN_<name>.md        (任意: 追加順に採番)
 ├── 03_design_system/
 │   └── 01_reference.md     (必須: foundation-ui へのポインタ)
-└── 04_adr/
-    └── NNNN-<kebab-title>.md  (発生時に `references/adr_template.md` からコピー)
+├── 04_adr/
+│   └── NNNN-<kebab-title>.md  (発生時に `references/adr_template.md` からコピー)
+└── 05_rules/
+    └── 01_testing.md       (my-standards から配布される共通規約。プロジェクト側では編集しない)
 ```
 
 - ファイル名は `NN_<name>.md` 形式（`NN` は2桁ゼロ埋め）
