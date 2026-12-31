@@ -2,6 +2,10 @@ _subdirectory: template
 _min_copier_version: "9"
 _templates_suffix: ""
 _answers_file: .copier-answers.standards.yml
+_skip_if_exists:
+  - docs/01_project/01_overview.md
+  - docs/01_project/02_legal.md
+  - docs/02_development_docs/03_security.md
 
 project_name:
   type: str
